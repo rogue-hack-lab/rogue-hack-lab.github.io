@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en-us">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Rogue Hack Lab</title>
+  <meta name="description" content="Rogue Hack Lab, Medford, Oregon">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Montserrat">
+  <style>
+    html, body {
+      height: 100%;
+      margin: 0;
+      overflow: hidden;
+      background: #2D2E2D;
+    }
+
+    #particles-js {
+      position: fixed;
+      inset: 0;
+    }
+
+    #particles-js canvas {
+      display: block;
+    }
+
+    header {
+      position: fixed;
+      inset: 0;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      color: #FFF;
+      font-family: 'Montserrat', sans-serif;
+      text-align: center;
+      pointer-events: none;
+    }
+
+    h1, p {
+      margin: 0;
+    }
+
+    /* Half the window wide, but never too tall for short windows. */
+    h1 img {
+      display: block;
+      width: min(max(50vw, 280px), 90vw, 90vh);
+      height: auto;
+    }
+
+    p {
+      margin-top: 5px;
+      font-size: 20px;
+      line-height: 1;
+      letter-spacing: -1px;
+    }
+
+    @media (min-width: 768px) {
+      p {
+        font-size: 40px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div id="particles-js" aria-hidden="true"></div>
+  <header>
+    <h1><img src="/img/herologo.svg" width="990" height="765" alt="Rogue Hack Lab"></h1>
+    <p>Medford, Oregon</p>
+  </header>
+
+  <script src="https://cdn.jsdelivr.net/particles.js/2.0.0/particles.min.js"></script>
+  <script>
+    particlesJS('particles-js', {
+      particles: {
+        number: { value: 30, density: { enable: true, value_area: 800 } },
+        color: { value: '#813c0e' },
+        shape: { type: 'polygon', stroke: { width: 0, color: '#000000' }, polygon: { nb_sides: 4 } },
+        opacity: { value: 0.5, random: false, anim: { enable: false } },
+        size: { value: 20, random: true, anim: { enable: false } },
+        line_linked: { enable: true, distance: 150, color: '#e87020', opacity: 0.4, width: 5 },
+        move: { enable: true, speed: 4, direction: 'none', random: true, straight: false, out_mode: 'out', bounce: false }
+      },
+      interactivity: {
+        detect_on: 'window',
+        events: {
+          onhover: { enable: false, mode: 'grab' },
+          onclick: { enable: true, mode: 'push' },
+          resize: true
+        },
+        modes: { push: { particles_nb: 4 } }
+      },
+      retina_detect: true
+    });
+  </script>
+</body>
+</html>

@@ -1,16 +1,4 @@
 [build]
-  publish = "public"
-  command = "HUGO_BASEURL=$URL hugo --minify; npm run build:functions"
-  functions = "./functions-build"
-
-[build.environment]
-  HUGO_VERSION = "0.58.3"
-
-[context.deploy-preview]
-  command = "HUGO_BASEURL=$DEPLOY_PRIME_URL hugo --i18n-warnings; npm run build:functions"
-
-[context.deploy-preview.environment]
-  HUGO_GOOGLEANALYTICS = "dev"
-
-[context.production.environment]
-  HUGO_ENV = "production"
+  publish = "static"
+  # Nothing to build. This overrides any build command set in the Netlify UI.
+  command = "true"

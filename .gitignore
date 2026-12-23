@@ -1,12 +1,2 @@
-_site
-.sass-cache
+.vscode
 node_modules
-.vscode
-Gemfile.lock
-
-.jekyll-cache/
-_gen
-functions-build/
-public/
-
-.vscode
